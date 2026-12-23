@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Auto Clicker Macro</string>
+    <string name="accessibility_service_label">Auto Clicker Macro</string>
+    <string name="accessibility_service_description">Runs macros you create using screen taps and swipes. Actions start only when you press Run.</string>
+</resources>
